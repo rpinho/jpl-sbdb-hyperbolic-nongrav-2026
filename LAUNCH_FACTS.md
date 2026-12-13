@@ -1,6 +1,7 @@
 # LAUNCH_FACTS.md — Verified Release Facts
 
 - **Repository:** https://github.com/rpinho/jpl-sbdb-hyperbolic-nongrav-2026
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25161082 (Concept DOI: `10.5281/zenodo.25161081`, Record: https://zenodo.org/records/25161082)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **Referee Verdict:** `ACCEPT` (`REFEREE_R2.md`, 2026-12-13; R1 had 0 FATAL, 4 MINOR, all 4 closed and independently verified)
 - **Verification:** `13/13` bare `pytest` pass; bit-for-bit `diff` exit 0 on `results/unblinded_audit.json` and `results/assumptions_checks.json` from a fresh clone using SHA256-verified `data/` snapshots.

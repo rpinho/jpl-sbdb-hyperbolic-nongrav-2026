@@ -1,5 +1,7 @@
 # Blind Statistical & Physical Audit of Hyperbolic Non-Gravitational Accelerations (NASA/JPL SBDB)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25161082.svg)](https://doi.org/10.5281/zenodo.25161082)
+
 A pre-registered, blinded statistical and physical audit of non-gravitational accelerations $(A_1, A_2, A_3)$ across the entire public NASA/JPL Small-Body Database (SBDB) hyperbolic and near-parabolic catalog ($e \ge 0.99$), cross-checked against all JPL SBDB non-gravitational comets.
 
 ## Core Finding
@@ -58,6 +60,10 @@ Expected output: `13 passed`, and `results/unblinded_audit.json` / `results/assu
 - `tests/`: 13 permanent unit and regression tests.
 - `data/`: Public JPL SBDB JSON snapshots and `manifest.json` (SHA256 verified).
 - `results/`: `unblinded_audit.json`, `control_swarm.json`, `assumptions_checks.json`.
+
+## Citation
+
+Pinho, R. (2026). *Blind Statistical and Physical Audit of Non-Gravitational Accelerations in Hyperbolic and Near-Parabolic NASA/JPL SBDB Objects (e >= 0.99)* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25161082
 
 ## AI-Assistance Disclosure & Review Status
 
