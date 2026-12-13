@@ -1,0 +1,38 @@
+{
+  "runtime_sec": 94.27,
+  "seed": 20261213,
+  "n_nulls": 2500,
+  "n_injections": 2500,
+  "model_a": {
+    "pure_srp_hi_snr_n": 1237,
+    "pure_srp_recovery_rate": 0.9814066289409863,
+    "tilted_sail_hi_snr_n": 821,
+    "tilted_sail_recovery_rate": 0.9732034104750305,
+    "null_hi_snr_n": 1748,
+    "null_strong_srp_fpr": 0.009153318077803204,
+    "median_bf_rad_pure_srp": 1.1702431072964226,
+    "median_bf_rad_outgas_null": -13.900955927420029
+  },
+  "model_b": {
+    "n_null_loo_evals": 2500,
+    "null_fpr_alpha_005": 0.0748,
+    "scrambled_null_fpr_alpha_005": 0.078,
+    "n_high_am_injections_tested": 375,
+    "high_am_recovery_95pct": 0.9893333333333333
+  },
+  "model_c": {
+    "am_95ci_coverage": 0.9476,
+    "thin_sail_5mm_n": 1345,
+    "thin_sail_5mm_recovery": 0.9836431226765799,
+    "outgas_null_thin_sail_fpr": 0.0112
+  },
+  "gates": {
+    "Gate_A_Inj_pass": true,
+    "Gate_A_Null_pass": true,
+    "Gate_B_Inj_pass": true,
+    "Gate_B_Null_pass": true,
+    "Gate_C_Cal_95CI_pass": true,
+    "Gate_C_ThinSail_pass": true
+  },
+  "all_gates_passed": true
+}

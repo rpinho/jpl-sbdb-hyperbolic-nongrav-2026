@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Blind Statistical and Physical Audit of Non-Gravitational Accelerations in Hyperbolic and Near-Parabolic NASA/JPL SBDB Objects (e >= 0.99)"
+message: "If you use this code, data snapshot, or audit results, please cite this release."
+type: dataset
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/jpl-sbdb-hyperbolic-nongrav-2026"
+keywords:
+  - astronomy
+  - interstellar objects
+  - hyperbolic comets
+  - non-gravitational acceleration
+  - solar radiation pressure
+  - JPL SBDB
+  - Oumuamua
+  - 2I/Borisov
+  - 3I/ATLAS

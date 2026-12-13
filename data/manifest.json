@@ -1,0 +1,12 @@
+{
+  "q1_count": 97,
+  "q2_count": 530,
+  "q3_count": 1008,
+  "q4_count": 97,
+  "sha256": {
+    "q1_e_ge_099_nongrav.json": "6378c2f8b05971a7a4ce74d1b22c694603416e6cd0f20de6372d9a9e9763b954",
+    "q2_e_gt_1_all.json": "df23c764869bae0920d4c5c2dc864806d6bba5f186f7e5eef5b480fd4ecb259c",
+    "q3_all_nongrav.json": "1f73f1a3020b3dd36e59adb4f715d2ccd671dc838c350d601a7f7f18dc978782",
+    "q4_e_ge_099_details.json": "fccb418ddde9f2aa877a6b41dfcf468e80eacb8070ff700d7e4612349a108b6a"
+  }
+}

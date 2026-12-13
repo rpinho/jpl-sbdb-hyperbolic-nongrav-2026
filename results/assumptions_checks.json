@@ -1,0 +1,258 @@
+{
+  "collinearity_table": {
+    "short_inner_1.1_1.6au": {
+      "H2O_vs_SRP": {
+        "r2": 0.995248,
+        "frac_resid_rms": 0.068933,
+        "min_snr_for_3sigma_separation": 43.5,
+        "amp_ratio": 0.898
+      },
+      "CO2_vs_SRP": {
+        "r2": 0.99971,
+        "frac_resid_rms": 0.017019,
+        "min_snr_for_3sigma_separation": 176.3,
+        "amp_ratio": 0.9623
+      },
+      "CO_vs_SRP": {
+        "r2": 0.999748,
+        "frac_resid_rms": 0.015878,
+        "min_snr_for_3sigma_separation": 188.9,
+        "amp_ratio": 0.9637
+      }
+    },
+    "medium_inner_1.1_2.2au": {
+      "H2O_vs_SRP": {
+        "r2": 0.961872,
+        "frac_resid_rms": 0.195264,
+        "min_snr_for_3sigma_separation": 15.4,
+        "amp_ratio": 0.8234
+      },
+      "CO2_vs_SRP": {
+        "r2": 0.998997,
+        "frac_resid_rms": 0.031676,
+        "min_snr_for_3sigma_separation": 94.7,
+        "amp_ratio": 0.9493
+      },
+      "CO_vs_SRP": {
+        "r2": 0.999262,
+        "frac_resid_rms": 0.027171,
+        "min_snr_for_3sigma_separation": 110.4,
+        "amp_ratio": 0.9527
+      }
+    },
+    "snowline_1.0_3.0au": {
+      "H2O_vs_SRP": {
+        "r2": 0.928423,
+        "frac_resid_rms": 0.267539,
+        "min_snr_for_3sigma_separation": 11.2,
+        "amp_ratio": 0.8295
+      },
+      "CO2_vs_SRP": {
+        "r2": 0.99765,
+        "frac_resid_rms": 0.048478,
+        "min_snr_for_3sigma_separation": 61.9,
+        "amp_ratio": 0.9543
+      },
+      "CO_vs_SRP": {
+        "r2": 0.998613,
+        "frac_resid_rms": 0.037247,
+        "min_snr_for_3sigma_separation": 80.5,
+        "amp_ratio": 0.9595
+      }
+    },
+    "wide_0.8_4.5au": {
+      "H2O_vs_SRP": {
+        "r2": 0.948241,
+        "frac_resid_rms": 0.227506,
+        "min_snr_for_3sigma_separation": 13.2,
+        "amp_ratio": 0.9228
+      },
+      "CO2_vs_SRP": {
+        "r2": 0.995582,
+        "frac_resid_rms": 0.06647,
+        "min_snr_for_3sigma_separation": 45.1,
+        "amp_ratio": 0.9841
+      },
+      "CO_vs_SRP": {
+        "r2": 0.997998,
+        "frac_resid_rms": 0.044747,
+        "min_snr_for_3sigma_separation": 67.0,
+        "amp_ratio": 0.9893
+      }
+    },
+    "outer_2.0_5.0au": {
+      "H2O_vs_SRP": {
+        "r2": 0.558575,
+        "frac_resid_rms": 0.664398,
+        "min_snr_for_3sigma_separation": 4.5,
+        "amp_ratio": 0.1678
+      },
+      "CO2_vs_SRP": {
+        "r2": 0.964819,
+        "frac_resid_rms": 0.187565,
+        "min_snr_for_3sigma_separation": 16.0,
+        "amp_ratio": 0.7739
+      },
+      "CO_vs_SRP": {
+        "r2": 0.998764,
+        "frac_resid_rms": 0.035155,
+        "min_snr_for_3sigma_separation": 85.3,
+        "amp_ratio": 0.8655
+      }
+    }
+  },
+  "albedo_uncertainty": {
+    "h_ref": 22.4,
+    "pv_002_to_050_radius_factor": 5.0,
+    "pv_002_to_050_mass_factor": 125.0,
+    "sweep": {
+      "pv_0.02": {
+        "radius_m": 155.59,
+        "mass_rho500_kg": 7888575310.1,
+        "am_sphere_rho500_m2_kg": 1e-05
+      },
+      "pv_0.04": {
+        "radius_m": 110.02,
+        "mass_rho500_kg": 2789032547.8,
+        "am_sphere_rho500_m2_kg": 1.4e-05
+      },
+      "pv_0.1": {
+        "radius_m": 69.58,
+        "mass_rho500_kg": 705575625.6,
+        "am_sphere_rho500_m2_kg": 2.2e-05
+      },
+      "pv_0.2": {
+        "radius_m": 49.2,
+        "mass_rho500_kg": 249458654.7,
+        "am_sphere_rho500_m2_kg": 3e-05
+      },
+      "pv_0.5": {
+        "radius_m": 31.12,
+        "mass_rho500_kg": 63108602.5,
+        "am_sphere_rho500_m2_kg": 4.8e-05
+      }
+    }
+  },
+  "hidden_volatile_benchmark": {
+    "pv_010": {
+      "a1_eff_m_s2": 5.010002421312372e-06,
+      "sigma_a1_eff_m_s2": 2.0040009685249488e-07,
+      "am_srp_nominal_m2_kg": 1.0032469043291614,
+      "am_srp_nominal_sigma": 0.040129876173166455,
+      "am_srp_sail_m2_kg": 0.6130953304233764,
+      "h_eff_porous_mm": 1.9935272078784385,
+      "h_eff_rock_mm": 0.49838180196960963,
+      "h_eff_sail_mm": 0.8155338577684522,
+      "is_thin_sail_5mm": true,
+      "radius_source": "photometric_pv_0.1",
+      "radius_nom_m": 69.58169201798235,
+      "am_sphere_nom_m2_kg": 2.1557394718316816e-05,
+      "srp_density_anomaly_ratio": 46538.411410017274,
+      "radius_range_pv_002_050_m": [
+        31.117878668332608,
+        155.58939334166305
+      ],
+      "srp_anomaly_range_pv_002_050": [
+        20812.61029553009,
+        104063.05147765047
+      ],
+      "volatiles": {
+        "H2O": {
+          "v_th_m_s": 476.99406840729375,
+          "mdot_req_1au_kg_s": 14.821717193507798,
+          "mdot_max_1au_kg_s": 7.036984670748727,
+          "feasibility_ratio_req_over_max": 2.106259696019884,
+          "arc_frac_mass_loss": 0.05317710028001342
+        },
+        "CO2": {
+          "v_th_m_s": 201.48679308938875,
+          "mdot_req_1au_kg_s": 35.08850915988872,
+          "mdot_max_1au_kg_s": 33.75367223426932,
+          "feasibility_ratio_req_over_max": 1.0395464207969696,
+          "arc_frac_mass_loss": 0.12588994553808347
+        },
+        "CO": {
+          "v_th_m_s": 150.04339385401846,
+          "mdot_req_1au_kg_s": 47.11884344466443,
+          "mdot_max_1au_kg_s": 71.12380935078178,
+          "feasibility_ratio_req_over_max": 0.6624904356890511,
+          "arc_frac_mass_loss": 0.16905217055637076
+        },
+        "N2": {
+          "v_th_m_s": 136.96291788087007,
+          "mdot_req_1au_kg_s": 51.6188709637668,
+          "mdot_max_1au_kg_s": 82.97777757591207,
+          "feasibility_ratio_req_over_max": 0.6220806639047831,
+          "arc_frac_mass_loss": 0.18519729136267954
+        },
+        "H2": {
+          "v_th_m_s": 250.11697487560045,
+          "mdot_req_1au_kg_s": 28.266258971147124,
+          "mdot_max_1au_kg_s": 44.25481470715311,
+          "feasibility_ratio_req_over_max": 0.6387160167361026,
+          "arc_frac_mass_loss": 0.10141319445144416
+        }
+      }
+    },
+    "pv_050": {
+      "a1_eff_m_s2": 5.010002421312372e-06,
+      "sigma_a1_eff_m_s2": 2.0040009685249488e-07,
+      "am_srp_nominal_m2_kg": 1.0032469043291614,
+      "am_srp_nominal_sigma": 0.040129876173166455,
+      "am_srp_sail_m2_kg": 0.6130953304233764,
+      "h_eff_porous_mm": 1.9935272078784385,
+      "h_eff_rock_mm": 0.49838180196960963,
+      "h_eff_sail_mm": 0.8155338577684522,
+      "is_thin_sail_5mm": true,
+      "radius_source": "photometric_pv_0.5",
+      "radius_nom_m": 31.117878668332608,
+      "am_sphere_nom_m2_kg": 4.8203800007951336e-05,
+      "srp_density_anomaly_ratio": 20812.61029553009,
+      "radius_range_pv_002_050_m": [
+        31.117878668332608,
+        155.58939334166305
+      ],
+      "srp_anomaly_range_pv_002_050": [
+        20812.61029553009,
+        104063.05147765047
+      ],
+      "volatiles": {
+        "H2O": {
+          "v_th_m_s": 476.99406840729375,
+          "mdot_req_1au_kg_s": 1.3256946875184332,
+          "mdot_max_1au_kg_s": 1.1850223665917814,
+          "feasibility_ratio_req_over_max": 1.1187085787513333,
+          "arc_frac_mass_loss": 0.05317710028001342
+        },
+        "CO2": {
+          "v_th_m_s": 201.48679308938875,
+          "mdot_req_1au_kg_s": 3.1384116684254075,
+          "mdot_max_1au_kg_s": 5.684090334669053,
+          "feasibility_ratio_req_over_max": 0.552139653601782,
+          "arc_frac_mass_loss": 0.12588994553808347
+        },
+        "CO": {
+          "v_th_m_s": 150.04339385401846,
+          "mdot_req_1au_kg_s": 4.214437478537599,
+          "mdot_max_1au_kg_s": 11.977190348052648,
+          "feasibility_ratio_req_over_max": 0.35187196296189927,
+          "arc_frac_mass_loss": 0.16905217055637078
+        },
+        "N2": {
+          "v_th_m_s": 136.96291788087007,
+          "mdot_req_1au_kg_s": 4.616932175870905,
+          "mdot_max_1au_kg_s": 13.973388739394755,
+          "feasibility_ratio_req_over_max": 0.33040891239606945,
+          "arc_frac_mass_loss": 0.1851972913626795
+        },
+        "H2": {
+          "v_th_m_s": 250.11697487560045,
+          "mdot_req_1au_kg_s": 2.528211061163929,
+          "mdot_max_1au_kg_s": 7.45247399434387,
+          "feasibility_ratio_req_over_max": 0.33924453316881614,
+          "arc_frac_mass_loss": 0.10141319445144417
+        }
+      }
+    }
+  }
+}
